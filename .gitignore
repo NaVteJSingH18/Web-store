@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment variables (never commit real secrets)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Build outputs
+dist/
+build/
+client/dist/
+server/dist/
+
+# Logs & runtime
+logs/
+*.log
+npm-debug.log*
+.docs
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local assistant instructions (keep out of public repo)
+AGENTS.md
